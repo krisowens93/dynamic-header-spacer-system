@@ -1,0 +1,19 @@
+=== Changelog ===
+
+= 1.0.0 – February 2026 =
+Initial public release of the Dynamic Header Spacer System.
+
+– Adds admin settings panel to enable/disable spacer logic
+– Supports sticky opaque, transparent, semi-transparent, and non-sticky header types
+– Automatic detection of whether the top bar is inside or outside the header to prevent double spacing
+– Transparency Breakpoint field for themes where the header switches behavior at a custom viewport width
+– Custom Content Container Selector to support themes that don't use #site-content
+– Custom Top Bar Selector to support themes using non-standard top bar IDs
+– Mobile Top Bar support for themes using separate mobile page templates with different selectors
+– "Push Header Down by Top Bar Height" feature for themes with both fixed top bar and fixed header
+– Remove Spacer Below This Width setting for mobile/hamburger layout control
+– Manual height override for edge cases
+– Admin toggles to remove theme-applied padding-top or margin-top from content containers
+– Custom CSS field for front-end style injection
+– Built-in FAQ documentation in the admin settings panel
+– Backward compatible with a range of WordPress theme structures

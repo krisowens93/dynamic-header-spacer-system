@@ -1,0 +1,67 @@
+.form-table th {
+    width: 220px;
+}
+
+/* ----- Custom CSS Section Styles ----- */
+
+#dhss_custom_css {
+  font-family: monospace;
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  min-height: 180px;
+  resize: vertical;
+}
+
+/* ----- FAQ Section Styles ----- */
+
+.dhss-faq-wrapper {
+  max-width: 800px;
+  margin-top: 20px;
+}
+
+.dhss-faq {
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.dhss-faq summary {
+  cursor: pointer;
+  padding: 10px 14px 10px 40px;
+  font-weight: 600;
+  background: #f6f7f7;
+  border-bottom: 1px solid #ccc;
+  list-style: none;
+  position: relative;
+}
+
+.dhss-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.dhss-faq summary::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%) rotate(0deg);
+  transition: transform 0.2s ease-in-out;
+  width: 12px;
+  height: 12px;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="black" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M5.23 7.21a.75.75 0 011.06.02L10 10.938l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z"/></svg>');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.dhss-faq[open] summary::before {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.dhss-faq div {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #333;
+  background: #fff;
+}
